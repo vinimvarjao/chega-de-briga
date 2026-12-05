@@ -1,6 +1,29 @@
 # Chega de Briga
 
-PWA para organizar tarefas recorrentes e compras compartilhadas de uma casa. O repositório contém a interface React, a API Fastify, o contrato de dados administrativo e o design system.
+**PWA para dividir as tarefas da casa e a lista de compras sem discussão.** Tarefas recorrentes e compras compartilhadas da casa num só app, que funciona no celular como PWA, sem loja de aplicativos.
+
+![AGPL-3.0](https://img.shields.io/badge/licença-AGPL--3.0-blue) ![PWA](https://img.shields.io/badge/PWA-React-61dafb) ![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178c6)
+
+## O que o produto faz
+
+- **Início:** visão geral da casa.
+- **Tarefas e rotinas:** tarefas recorrentes da casa, com rotinas.
+- **Compras:** lista de compras compartilhada.
+- **Landing e guias:** páginas estáticas, legíveis sem JavaScript, sobre divisão de tarefas e lista de compras compartilhada.
+
+**Estado:** a PWA e a API com PostgreSQL estão implementadas. O cadastro público segue fechado por padrão (`PUBLIC_SIGNUP_ENABLED=false`), com lista de espera na landing.
+
+## Como é feito
+
+| Camada | Tecnologia |
+|---|---|
+| Interface | React, TypeScript, Vite, PWA |
+| API | Fastify, PostgreSQL |
+| Domínio | pacote TypeScript compartilhado entre interface e API |
+| Design | design system próprio, com tokens e manual de marca em `design-system/` |
+| Deploy | Docker, Nginx e Coolify |
+
+O repositório contém a interface React, a API Fastify, o contrato de dados administrativo e o design system.
 
 ## Desenvolvimento local
 
